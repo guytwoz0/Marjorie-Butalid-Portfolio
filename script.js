@@ -1,484 +1,231 @@
 
-/* =========================================
-   1. PERSONAL INFORMATION
-========================================= */
+/* =====================================
+   MARJORIE D. BUTALID - PORTFOLIO
+   Website functionality and content
+===================================== */
 
-const personalInfo = {
-    name: "MARJORIE D. BUTALID",
-    email: "your@email.com",
-
-    roles: [
-        "Student",
-        "Creative Thinker",
-        "Future Developer",
-        "Technology Enthusiast"
-    ]
-};
-
-
-/* =========================================
-   2. MY SKILLS
-   ADD MORE SKILLS BY COPYING AN OBJECT
-========================================= */
-
+/* SKILLS
+   Add another object to add a new skill.
+*/
 const skills = [
     {
-        icon: "⌘",
-        name: "PowerPoint",
+        number: "01",
+        title: "PowerPoint",
         description: "Creating organized, informative, and creative presentations."
     },
     {
-        icon: "✧",
-        name: "Editing",
+        number: "02",
+        title: "Editing",
         description: "Editing digital content and improving visual presentations."
     },
     {
-        icon: "⚡",
-        name: "Teamwork",
+        number: "03",
+        title: "Teamwork",
         description: "Working and cooperating with others to achieve common goals."
     },
     {
-        icon: "◈",
-        name: "Creativity",
+        number: "04",
+        title: "Creativity",
         description: "Exploring new ideas and expressing creativity through DIY projects."
     },
     {
-        icon: "◇",
-        name: "Time Management",
+        number: "05",
+        title: "Time Management",
         description: "Balancing school responsibilities and personal activities."
     },
     {
-        icon: "▣",
-        name: "Problem Solving",
+        number: "06",
+        title: "Problem Solving",
         description: "Finding practical solutions and learning from challenges."
     }
 ];
 
-
-/* =========================================
-   3. MY PROJECTS
-   ADD MORE PROJECTS BY COPYING AN OBJECT
-========================================= */
-
-const projects = [
+/* ABOUT ME - THREE CARDS
+   Add another object to add another story card.
+*/
+const stories = [
     {
-        title: "ABOUT",
-        category: "My Story",
-        description:
-            "I am Marjorie D. Butalid from Liloan, Cebu. " +
-            "I completed my elementary and high school education " +
-            "at Lataban Elementary School and Lataban National High School. " +
-            "I am a hardworking and ambitious student who believes in " +
-            "continuous learning, personal development, and creating a better future.",
-        icon: "</>",
-        image: "",
-        link: "#"
+        number: "01",
+        category: "ABOUT",
+        title: "My Story",
+        description: "I am Marjorie D. Butalid from Liloan, Cebu. I completed my elementary and high school education at Lataban Elementary School and Lataban National High School. I am a hardworking and ambitious student who believes in continuous learning, personal development, and creating a better future."
     },
     {
-        title: "PURPOSE",
-        category: "My Goals",
-        description:
-            "My biggest dream is to become a successful and financially " +
-            "independent woman. I aspire to build my career in Japan, " +
-            "experience living in a different country, support my parents, " +
-            "and create a comfortable and meaningful life through my own hard work.",
-        icon: "✧",
-        image: "",
-        link: "#"
+        number: "02",
+        category: "PURPOSE",
+        title: "My Goals",
+        description: "My biggest dream is to become a successful and financially independent woman. I aspire to build my career in Japan, experience living in a different country, support my parents, and create a comfortable and meaningful life through my own hard work."
     },
     {
-        title: "PASSION",
-        category: "My Interests",
-        description:
-            "I enjoy skating, motorcycle riding, yoga, jogging, playing " +
-            "online games, and exploring new activities. I also enjoy editing " +
-            "and DIY projects. I love learning things I haven't experienced " +
-            "before because every new skill gives me an opportunity to grow.",
-        icon: "{ }",
-        image: "",
-        link: "#"
+        number: "03",
+        category: "PASSION",
+        title: "My Interests",
+        description: "I enjoy skating, motorcycle riding, yoga, jogging, playing online games, and exploring new activities. I also enjoy editing and DIY projects. I love learning things I haven't experienced before because every new skill gives me an opportunity to grow."
     }
 ];
 
-
-/* =========================================
-   4. MY ACHIEVEMENTS
-   ADD MORE ACHIEVEMENTS BY COPYING AN OBJECT
-========================================= */
-
+/* ACHIEVEMENTS
+   Add another object to add another achievement.
+*/
 const achievements = [
     {
-        icon: "🏆",
-        title: "First District-Level Competition Representative",
-        description:
-            "Represented my school in a district-level competition " +
-            "against students from other schools.",
+        number: "01",
+        title: "District-Level Competition Representative",
+        description: "Represented my school in a district-level competition against students from other schools.",
         year: "2020–2021"
     },
     {
-        icon: "✧",
+        number: "02",
         title: "ALS Skills Training Participation",
-        description:
-            "Participated in Reflexology and Pastry training " +
-            "to develop practical and technical skills.",
-        year: "2020–2021"
+        description: "Participated in Reflexology and Pastry training to develop practical and technical skills.",
+        year: "2024–2025"
     },
     {
-        icon: "🎓",
+        number: "03",
         title: "Academic Achievement – With Honors",
-        description:
-            "Recognized for academic performance and dedication " +
-            "during my Senior High School years.",
+        description: "Recognized for academic performance and dedication during my Senior High School years.",
         year: "2023–2024"
     }
 ];
 
+/* DISPLAY SKILL CARDS */
+const skillsContainer = document.getElementById("skillsContainer");
 
-/* =========================================
-   5. DISPLAY SKILLS
-========================================= */
+skills.forEach(skill => {
+    const card = document.createElement("article");
+    card.className = "skill-card reveal";
 
-const skillsContainer =
-    document.getElementById("skillsContainer");
+    card.innerHTML = `
+        <span class="card-number">${skill.number} / SKILL</span>
+        <h3>${skill.title}</h3>
+        <p>${skill.description}</p>
+    `;
 
-if (skillsContainer) {
-    skillsContainer.innerHTML = skills.map(skill => `
-        <div class="skill-card reveal">
-            <div class="skill-icon">${skill.icon}</div>
-            <h3>${skill.name}</h3>
-            <p>${skill.description}</p>
+    skillsContainer.appendChild(card);
+});
+
+/* DISPLAY STORY CARDS */
+const storyContainer = document.getElementById("storyContainer");
+
+stories.forEach(story => {
+    const card = document.createElement("article");
+    card.className = "story-card reveal";
+
+    card.innerHTML = `
+        <div class="story-card-top">
+            <span class="story-card-number">${story.number}</span>
+            <span class="story-category">${story.category}</span>
         </div>
-    `).join("");
-}
+        <h3>${story.title}</h3>
+        <p>${story.description}</p>
+    `;
 
+    storyContainer.appendChild(card);
+});
 
-/* =========================================
-   6. DISPLAY PROJECTS
-========================================= */
+/* DISPLAY ACHIEVEMENTS */
+const achievementsContainer = document.getElementById("achievementsContainer");
 
-const projectsContainer =
-    document.getElementById("projectsContainer");
+achievements.forEach(achievement => {
+    const item = document.createElement("article");
+    item.className = "achievement-item reveal";
 
-if (projectsContainer) {
-    projectsContainer.innerHTML = projects.map(project => `
-        <article class="project-card reveal">
+    item.innerHTML = `
+        <span class="achievement-number">${achievement.number}</span>
 
-            <div class="project-image">
-                ${
-                    project.image
-                    ? `<img src="${project.image}" alt="${project.title}">`
-                    : `<span>${project.icon}</span>`
-                }
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-category">
-                    ${project.category}
-                </span>
-
-                <h3>${project.title}</h3>
-
-                <p>${project.description}</p>
-
-                <a href="${project.link}" class="project-link">
-                    Learn More ↗
-                </a>
-
-            </div>
-
-        </article>
-    `).join("");
-}
-
-
-/* =========================================
-   7. DISPLAY ACHIEVEMENTS
-========================================= */
-
-const achievementsContainer =
-    document.getElementById("achievementsContainer");
-
-if (achievementsContainer) {
-    achievementsContainer.innerHTML = achievements.map(item => `
-        <div class="achievement-item reveal">
-
-            <div class="achievement-icon">
-                ${item.icon}
-            </div>
-
-            <div class="achievement-info">
-                <h3>${item.title}</h3>
-                <p>${item.description}</p>
-            </div>
-
-            <span class="achievement-year">
-                ${item.year}
-            </span>
-
+        <div class="achievement-info">
+            <h3>${achievement.title}</h3>
+            <p>${achievement.description}</p>
         </div>
-    `).join("");
-}
 
+        <span class="achievement-year">${achievement.year}</span>
+    `;
 
-/* =========================================
-   8. UPDATE PERSONAL INFORMATION
-========================================= */
-
-// Update the Home section name.
-
-const heroHeading = document.querySelector(".hero h1");
-
-if (heroHeading) {
-    heroHeading.innerHTML =
-        `Hello, I'm <span>${personalInfo.name}</span>`;
-}
-
-
-// Update the About section introduction.
-
-const aboutParagraphs =
-    document.querySelectorAll(".about-content p");
-
-aboutParagraphs.forEach(paragraph => {
-    paragraph.textContent = paragraph.textContent.replace(
-        "YOUR NAME",
-        personalInfo.name
-    );
+    achievementsContainer.appendChild(item);
 });
 
+/* MOBILE NAVIGATION */
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+const navLinks = document.querySelectorAll(".nav-link");
 
-// Update the About section name detail.
+menuToggle.addEventListener("click", () => {
+    const isOpen = navbar.classList.toggle("show");
 
-document.querySelectorAll(".about-details p").forEach(detail => {
-    detail.innerHTML = detail.innerHTML.replace(
-        "YOUR NAME",
-        personalInfo.name
-    );
+    menuToggle.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", isOpen);
 });
 
-
-// Update email addresses and email links.
-
-document.querySelectorAll(".contact-details p").forEach(detail => {
-    if (detail.textContent.toLowerCase().includes("email:")) {
-        detail.innerHTML =
-            `<strong>Email:</strong> ${personalInfo.email}`;
-    }
-});
-
-document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-    link.href = `mailto:${personalInfo.email}`;
-});
-
-
-// Update the website title.
-
-document.title = `${personalInfo.name} | My Portfolio`;
-
-
-/* =========================================
-   9. MOBILE NAVIGATION
-========================================= */
-
-const menuToggle =
-    document.getElementById("menu-toggle");
-
-const navbar =
-    document.getElementById("navbar");
-
-if (menuToggle && navbar) {
-
-    menuToggle.setAttribute("aria-expanded", "false");
-
-    menuToggle.addEventListener("click", () => {
-
-        const isOpen = navbar.classList.toggle("show");
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            isOpen.toString()
-        );
-
+navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+        navbar.classList.remove("show");
+        menuToggle.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
     });
+});
 
+/* ACTIVE NAVIGATION LINK */
+const sections = document.querySelectorAll("main section[id]");
 
-    // Close the menu after clicking a navigation link.
-
-    navbar.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            navbar.classList.remove("show");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
+const activeSectionObserver = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(link => {
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("href") === "#" + entry.target.id
+                    );
+                });
+            }
         });
-
-    });
-
-}
-
-
-/* =========================================
-   10. SCROLL REVEAL ANIMATION
-========================================= */
-
-// Add reveal animation styles.
-
-const revealStyles = document.createElement("style");
-
-revealStyles.textContent = `
-    .reveal {
-        opacity: 0;
-        transform: translateY(25px);
-        transition: opacity 0.7s ease, transform 0.7s ease;
+    },
+    {
+        threshold: 0.2,
+        rootMargin: "-80px 0px -40% 0px"
     }
+);
 
-    .reveal.visible {
-        opacity: 1;
-        transform: translateY(0);
+sections.forEach(section => {
+    activeSectionObserver.observe(section);
+});
+
+/* SCROLL REVEAL ANIMATION */
+const revealObserver = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    },
+    {
+        threshold: 0.12
     }
+);
 
-    @media (prefers-reduced-motion: reduce) {
-        .reveal {
-            opacity: 1;
-            transform: none;
-            transition: none;
-        }
-    }
-`;
-
-document.head.appendChild(revealStyles);
-
-
-if ("IntersectionObserver" in window) {
-
-    const revealObserver = new IntersectionObserver(
-        (entries, observer) => {
-
-            entries.forEach(entry => {
-
-                if (entry.isIntersecting) {
-
-                    entry.target.classList.add("visible");
-
-                    observer.unobserve(entry.target);
-
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.12
-        }
-    );
-
-
+function activateRevealAnimations() {
     document.querySelectorAll(".reveal").forEach(element => {
         revealObserver.observe(element);
     });
-
-} else {
-
-    document.querySelectorAll(".reveal").forEach(element => {
-        element.classList.add("visible");
-    });
-
 }
 
+activateRevealAnimations();
 
-/* =========================================
-   11. ACTIVE NAVIGATION
-========================================= */
+/* UPDATE FOOTER YEAR */
+document.getElementById("year").textContent = new Date().getFullYear();
 
-const navigationLinks =
-    document.querySelectorAll(".navbar a");
+/* CLOSE MOBILE MENU WHEN CLICKING OUTSIDE */
+document.addEventListener("click", event => {
+    const clickedInsideMenu = navbar.contains(event.target);
+    const clickedToggle = menuToggle.contains(event.target);
 
-const pageSections =
-    document.querySelectorAll("section[id]");
-
-if ("IntersectionObserver" in window) {
-
-    const sectionObserver = new IntersectionObserver(
-        entries => {
-
-            entries.forEach(entry => {
-
-                if (entry.isIntersecting) {
-
-                    navigationLinks.forEach(link => {
-
-                        link.classList.remove("active");
-
-                        if (
-                            link.getAttribute("href") ===
-                            `#${entry.target.id}`
-                        ) {
-                            link.classList.add("active");
-                        }
-
-                    });
-
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.35
-        }
-    );
-
-
-    pageSections.forEach(section => {
-        sectionObserver.observe(section);
-    });
-
-}
-
-
-/* =========================================
-   12. AUTOMATIC COPYRIGHT YEAR
-========================================= */
-
-const yearElement =
-    document.getElementById("year");
-
-if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-}
-
-
-/* =========================================
-   13. SMOOTH BACK TO TOP
-========================================= */
-
-document.querySelectorAll('a[href="#home"]').forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        if (navbar) {
-            navbar.classList.remove("show");
-        }
-
-        if (menuToggle) {
-            menuToggle.setAttribute("aria-expanded", "false");
-        }
-
-    });
-
+    if (!clickedInsideMenu && !clickedToggle) {
+        navbar.classList.remove("show");
+        menuToggle.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    }
 });
 
-
-/* =========================================
-   14. CONSOLE MESSAGE
-========================================= */
-
-console.log(
-    `Welcome to ${personalInfo.name}'s portfolio!`
-);
+console.log("Marjorie's portfolio website is ready!");
