@@ -3,137 +3,134 @@
    1. PERSONAL INFORMATION
 ========================================= */
 
-// Change these details to your own.
-
 const personalInfo = {
-  name: " MARJORIE D. BUTALID ",
-  email: "your@email.com",
-  roles: [
-    "Student",
-    "Creative Thinker",
-    "Future Developer",
-    "Technology Enthusiast"
-  ]
+    name: "MARJORIE D. BUTALID",
+    email: "your@email.com",
+
+    roles: [
+        "Student",
+        "Creative Thinker",
+        "Future Developer",
+        "Technology Enthusiast"
+    ]
 };
 
 
 /* =========================================
    2. MY SKILLS
+   ADD MORE SKILLS BY COPYING AN OBJECT
 ========================================= */
 
-// ADD MORE SKILLS BY COPYING AN OBJECT.
-
 const skills = [
-  {
-    icon: "⌘",
-    name: "PowerPoint",
-    description: "Creating organized, informative, and creative presentations."
-  },
-  {
-    icon: "✧",
-    name: "Editing",
-    description: "Editing digital content and improving visual presentations."
-  },
-  {
-    icon: "⚡",
-    name: "Teamwork",
-    description: "Working and cooperating with others to achieve common goals."
-  },
-  {
-    icon: "◈",
-    name: "Creativity",
-    description: "Exploring new ideas and expressing creativity through DIY projects."
-  },
-  {
-    icon: "◇",
-    name: "Time Management",
-    description: "Balancing school responsibilities and personal activities."
-  },
-  {
-    icon: "▣",
-    name: "Problem Solving",
-    description: "Finding practical solutions and learning from challenges."
-  }
-
+    {
+        icon: "⌘",
+        name: "PowerPoint",
+        description: "Creating organized, informative, and creative presentations."
+    },
+    {
+        icon: "✧",
+        name: "Editing",
+        description: "Editing digital content and improving visual presentations."
+    },
+    {
+        icon: "⚡",
+        name: "Teamwork",
+        description: "Working and cooperating with others to achieve common goals."
+    },
+    {
+        icon: "◈",
+        name: "Creativity",
+        description: "Exploring new ideas and expressing creativity through DIY projects."
+    },
+    {
+        icon: "◇",
+        name: "Time Management",
+        description: "Balancing school responsibilities and personal activities."
+    },
+    {
+        icon: "▣",
+        name: "Problem Solving",
+        description: "Finding practical solutions and learning from challenges."
+    }
 ];
 
 
 /* =========================================
    3. MY PROJECTS
+   ADD MORE PROJECTS BY COPYING AN OBJECT
 ========================================= */
 
-// ADD MORE PROJECTS BY COPYING AN OBJECT.
-// Use image: "images/my-project.jpg" if you have a screenshot.
-// Leave image empty to use the artistic placeholder.
-
 const projects = [
-  {
-    title: " ABOUT",
-    category: " My Story",
-    description: "I am Marjorie D. Butalid from Liloan," +
-      " Cebu. I completed my elementary and high school " +
-      "education at Lataban Elementary School and Lataban " +
-      "National High School. I am a hardworking and ambitious s" +
-      "tudent who believes in continuous learning, personal " +
-      "development, and creating a better future.",
-    icon: "</>",
-    image: "",
-    link: "#"
-  },
-  {
-    title: "PURPOSE",
-    category: "My Goals",
-    description: "My biggest dream is to " +
-      "become a successful and financially " +
-      "independent woman. I aspire to build " +
-      "my career in Japan, experience living in" +
-      " a different country, support my parents," +
-      " and create a comfortable and meaningful " +
-      "life through my own hard work.",
-    icon: "✧",
-    image: "",
-    link: "#"
-  },
-  {
-    title: "PASSION",
-    category: "My Interests",
-    description: "I enjoy skating, motorcycle riding," +
-      "yoga, jogging, playing online games, and exploring" +
-      " new activities. I also enjoy editing and DIY projects." +
-      " I love learning things I haven't experienced before" +
-      " because every new skill gives me an opportunity to grow.",
-    icon: "{ }",
-    image: "",
-    link: "#"
-  },
-
+    {
+        title: "ABOUT",
+        category: "My Story",
+        description:
+            "I am Marjorie D. Butalid from Liloan, Cebu. " +
+            "I completed my elementary and high school education " +
+            "at Lataban Elementary School and Lataban National High School. " +
+            "I am a hardworking and ambitious student who believes in " +
+            "continuous learning, personal development, and creating a better future.",
+        icon: "</>",
+        image: "",
+        link: "#"
+    },
+    {
+        title: "PURPOSE",
+        category: "My Goals",
+        description:
+            "My biggest dream is to become a successful and financially " +
+            "independent woman. I aspire to build my career in Japan, " +
+            "experience living in a different country, support my parents, " +
+            "and create a comfortable and meaningful life through my own hard work.",
+        icon: "✧",
+        image: "",
+        link: "#"
+    },
+    {
+        title: "PASSION",
+        category: "My Interests",
+        description:
+            "I enjoy skating, motorcycle riding, yoga, jogging, playing " +
+            "online games, and exploring new activities. I also enjoy editing " +
+            "and DIY projects. I love learning things I haven't experienced " +
+            "before because every new skill gives me an opportunity to grow.",
+        icon: "{ }",
+        image: "",
+        link: "#"
+    }
 ];
 
 
 /* =========================================
    4. MY ACHIEVEMENTS
+   ADD MORE ACHIEVEMENTS BY COPYING AN OBJECT
 ========================================= */
 
-// ADD MORE ACHIEVEMENTS BY COPYING AN OBJECT.
-
 const achievements = [
-  {
-    icon: "🏆",
-    title: "First District-Level Competition Representative",
-    description: "Represented my school in a district-level competition " +
-      "against students from other schools. 2020–2021" +
-      "ALS Skills Training Participation" +
-      "Participated in Reflexology and Pastry training to develop practical and technical skills.",
-    year: "2020–2021"
-  },
-  {
-    icon: "✧",
-    title: "Academic Achievement",
-    description: "– With Honors" +
-      "Recognized for academic performance and dedication during my Senior High School years.",
-    year: "2023–2024"
-  },
-
+    {
+        icon: "🏆",
+        title: "First District-Level Competition Representative",
+        description:
+            "Represented my school in a district-level competition " +
+            "against students from other schools.",
+        year: "2020–2021"
+    },
+    {
+        icon: "✧",
+        title: "ALS Skills Training Participation",
+        description:
+            "Participated in Reflexology and Pastry training " +
+            "to develop practical and technical skills.",
+        year: "2020–2021"
+    },
+    {
+        icon: "🎓",
+        title: "Academic Achievement – With Honors",
+        description:
+            "Recognized for academic performance and dedication " +
+            "during my Senior High School years.",
+        year: "2023–2024"
+    }
 ];
 
 
@@ -141,59 +138,58 @@ const achievements = [
    5. DISPLAY SKILLS
 ========================================= */
 
-const skillsContainer = document.getElementById("skillsContainer");
+const skillsContainer =
+    document.getElementById("skillsContainer");
 
-skillsContainer.innerHTML = skills.map(skill => `
-    <div class="skill-card reveal">
-        <div class="skill-icon">${skill.icon}</div>
-        <h3>${skill.name}</h3>
-        <p>${skill.description}</p>
-    </div>
-`).join("");
+if (skillsContainer) {
+    skillsContainer.innerHTML = skills.map(skill => `
+        <div class="skill-card reveal">
+            <div class="skill-icon">${skill.icon}</div>
+            <h3>${skill.name}</h3>
+            <p>${skill.description}</p>
+        </div>
+    `).join("");
+}
 
 
 /* =========================================
    6. DISPLAY PROJECTS
 ========================================= */
 
-const projectsContainer = document.getElementById("projectsContainer");
+const projectsContainer =
+    document.getElementById("projectsContainer");
 
-projectsContainer.innerHTML = projects.map(project => `
+if (projectsContainer) {
+    projectsContainer.innerHTML = projects.map(project => `
+        <article class="project-card reveal">
 
-    <article class="project-card reveal">
+            <div class="project-image">
+                ${
+                    project.image
+                    ? `<img src="${project.image}" alt="${project.title}">`
+                    : `<span>${project.icon}</span>`
+                }
+            </div>
 
-        <div class="project-image">
+            <div class="project-content">
 
-            ${project.image
-  ? `<img src="${project.image}" alt="${project.title}">`
-  : `<span>${project.icon}</span>`
+                <span class="project-category">
+                    ${project.category}
+                </span>
+
+                <h3>${project.title}</h3>
+
+                <p>${project.description}</p>
+
+                <a href="${project.link}" class="project-link">
+                    Learn More ↗
+                </a>
+
+            </div>
+
+        </article>
+    `).join("");
 }
-
-        </div>
-
-        <div class="project-content">
-
-            <span class="project-category">
-                ${project.category}
-            </span>
-
-            <h3>${project.title}</h3>
-
-            <p>${project.description}</p>
-
-            <a href="${project.link}"
-               class="project-link"
-               ${project.link.startsWith("http")
-  ? 'target="_blank" rel="noopener noreferrer"'
-  : ''}>
-                View Project ↗
-            </a>
-
-        </div>
-
-    </article>
-
-`).join("");
 
 
 /* =========================================
@@ -201,207 +197,288 @@ projectsContainer.innerHTML = projects.map(project => `
 ========================================= */
 
 const achievementsContainer =
-  document.getElementById("achievementsContainer");
+    document.getElementById("achievementsContainer");
 
-achievementsContainer.innerHTML = achievements.map(item => `
+if (achievementsContainer) {
+    achievementsContainer.innerHTML = achievements.map(item => `
+        <div class="achievement-item reveal">
 
-    <div class="achievement-item reveal">
+            <div class="achievement-icon">
+                ${item.icon}
+            </div>
 
-        <div class="achievement-icon">
-            ${item.icon}
+            <div class="achievement-info">
+                <h3>${item.title}</h3>
+                <p>${item.description}</p>
+            </div>
+
+            <span class="achievement-year">
+                ${item.year}
+            </span>
+
         </div>
-
-        <div class="achievement-info">
-            <h3>${item.title}</h3>
-            <p>${item.description}</p>
-        </div>
-
-        <span class="achievement-year">
-            ${item.year}
-        </span>
-
-    </div>
-
-`).join("");
+    `).join("");
+}
 
 
 /* =========================================
-   8. TYPING ANIMATION
+   8. UPDATE PERSONAL INFORMATION
 ========================================= */
 
-const typingText = document.getElementById("typingText");
+// Update the Home section name.
 
-let roleIndex = 0;
-let characterIndex = 0;
-let deleting = false;
+const heroHeading = document.querySelector(".hero h1");
 
-function typeAnimation() {
-
-  const currentRole = personalInfo.roles[roleIndex];
-
-  if (deleting) {
-    characterIndex--;
-  } else {
-    characterIndex++;
-  }
-
-  typingText.textContent =
-    currentRole.substring(0, characterIndex);
-
-  let speed = deleting ? 45 : 100;
-
-  if (!deleting && characterIndex === currentRole.length) {
-
-    deleting = true;
-    speed = 1400;
-
-  } else if (deleting && characterIndex === 0) {
-
-    deleting = false;
-
-    roleIndex = (roleIndex + 1) % personalInfo.roles.length;
-
-    speed = 400;
-
-  }
-
-  setTimeout(typeAnimation, speed);
+if (heroHeading) {
+    heroHeading.innerHTML =
+        `Hello, I'm <span>${personalInfo.name}</span>`;
 }
 
-typeAnimation();
+
+// Update the About section introduction.
+
+const aboutParagraphs =
+    document.querySelectorAll(".about-content p");
+
+aboutParagraphs.forEach(paragraph => {
+    paragraph.textContent = paragraph.textContent.replace(
+        "YOUR NAME",
+        personalInfo.name
+    );
+});
+
+
+// Update the About section name detail.
+
+document.querySelectorAll(".about-details p").forEach(detail => {
+    detail.innerHTML = detail.innerHTML.replace(
+        "YOUR NAME",
+        personalInfo.name
+    );
+});
+
+
+// Update email addresses and email links.
+
+document.querySelectorAll(".contact-details p").forEach(detail => {
+    if (detail.textContent.toLowerCase().includes("email:")) {
+        detail.innerHTML =
+            `<strong>Email:</strong> ${personalInfo.email}`;
+    }
+});
+
+document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+    link.href = `mailto:${personalInfo.email}`;
+});
+
+
+// Update the website title.
+
+document.title = `${personalInfo.name} | My Portfolio`;
 
 
 /* =========================================
    9. MOBILE NAVIGATION
 ========================================= */
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+const menuToggle =
+    document.getElementById("menu-toggle");
 
-menuToggle.addEventListener("click", () => {
+const navbar =
+    document.getElementById("navbar");
 
-  const isOpen = navLinks.classList.toggle("show");
+if (menuToggle && navbar) {
 
-  menuToggle.setAttribute("aria-expanded", isOpen);
-
-});
-
-document.querySelectorAll(".nav-link").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    navLinks.classList.remove("show");
     menuToggle.setAttribute("aria-expanded", "false");
 
-  });
+    menuToggle.addEventListener("click", () => {
 
-});
+        const isOpen = navbar.classList.toggle("show");
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            isOpen.toString()
+        );
+
+    });
+
+
+    // Close the menu after clicking a navigation link.
+
+    navbar.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navbar.classList.remove("show");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        });
+
+    });
+
+}
 
 
 /* =========================================
    10. SCROLL REVEAL ANIMATION
 ========================================= */
 
-const revealObserver = new IntersectionObserver((entries) => {
+// Add reveal animation styles.
 
-  entries.forEach(entry => {
+const revealStyles = document.createElement("style");
 
-    if (entry.isIntersecting) {
-
-      entry.target.classList.add("visible");
-
-      revealObserver.unobserve(entry.target);
-
+revealStyles.textContent = `
+    .reveal {
+        opacity: 0;
+        transform: translateY(25px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
     }
 
-  });
+    .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
 
-}, {
-  threshold: 0.12
-});
+    @media (prefers-reduced-motion: reduce) {
+        .reveal {
+            opacity: 1;
+            transform: none;
+            transition: none;
+        }
+    }
+`;
+
+document.head.appendChild(revealStyles);
 
 
-function observeRevealElements() {
+if ("IntersectionObserver" in window) {
 
-  document.querySelectorAll(".reveal:not(.visible)")
-    .forEach(element => {
-      revealObserver.observe(element);
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+
+    document.querySelectorAll(".reveal").forEach(element => {
+        revealObserver.observe(element);
+    });
+
+} else {
+
+    document.querySelectorAll(".reveal").forEach(element => {
+        element.classList.add("visible");
     });
 
 }
-
-observeRevealElements();
 
 
 /* =========================================
    11. ACTIVE NAVIGATION
 ========================================= */
 
-const sections = document.querySelectorAll("main section[id]");
-const navigationLinks = document.querySelectorAll(".nav-link");
+const navigationLinks =
+    document.querySelectorAll(".navbar a");
 
-const sectionObserver = new IntersectionObserver((entries) => {
+const pageSections =
+    document.querySelectorAll("section[id]");
 
-  entries.forEach(entry => {
+if ("IntersectionObserver" in window) {
 
-    if (entry.isIntersecting) {
+    const sectionObserver = new IntersectionObserver(
+        entries => {
 
-      navigationLinks.forEach(link => {
+            entries.forEach(entry => {
 
-        link.classList.remove("active");
+                if (entry.isIntersecting) {
 
-        if (link.getAttribute("href") ===
-          `#${entry.target.id}`) {
+                    navigationLinks.forEach(link => {
 
-          link.classList.add("active");
+                        link.classList.remove("active");
 
+                        if (
+                            link.getAttribute("href") ===
+                            `#${entry.target.id}`
+                        ) {
+                            link.classList.add("active");
+                        }
+
+                    });
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.35
         }
+    );
 
-      });
 
-    }
+    pageSections.forEach(section => {
+        sectionObserver.observe(section);
+    });
 
-  });
-
-}, {
-  threshold: 0.35
-});
-
-sections.forEach(section => {
-  sectionObserver.observe(section);
-});
+}
 
 
 /* =========================================
    12. AUTOMATIC COPYRIGHT YEAR
 ========================================= */
 
-document.getElementById("currentYear").textContent =
-  new Date().getFullYear();
+const yearElement =
+    document.getElementById("year");
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
 
 
 /* =========================================
-   13. PERSONAL INFORMATION
+   13. SMOOTH BACK TO TOP
 ========================================= */
 
-// Automatically update your name and email links.
+document.querySelectorAll('a[href="#home"]').forEach(link => {
 
-document.querySelectorAll(".hero h1").forEach(element => {
-  element.innerHTML =
-    `${personalInfo.name}<span class="gradient-text">.</span>`;
+    link.addEventListener("click", () => {
+
+        if (navbar) {
+            navbar.classList.remove("show");
+        }
+
+        if (menuToggle) {
+            menuToggle.setAttribute("aria-expanded", "false");
+        }
+
+    });
+
 });
 
-document.querySelectorAll(".about-content strong").forEach(element => {
-  element.textContent = personalInfo.name;
-});
 
-document.querySelectorAll(".about-details strong").forEach(element => {
-  if (element.textContent === "Your Name") {
-    element.textContent = personalInfo.name;
-  }
-});
+/* =========================================
+   14. CONSOLE MESSAGE
+========================================= */
 
-document.querySelectorAll('a[href="mailto:your@email.com"]')
-  .forEach(link => {
-    link.href = `mailto:${personalInfo.email}`;
-  });
+console.log(
+    `Welcome to ${personalInfo.name}'s portfolio!`
+);
