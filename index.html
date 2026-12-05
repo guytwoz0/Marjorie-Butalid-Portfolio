@@ -4,191 +4,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Creative Digital Space</title>
+    <meta name="description" content="The personal portfolio of Marjorie D. Butalid.">
+    <title>Marjorie D. Butalid | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
     <!-- NAVIGATION -->
     <header class="header">
-        <a href="#home" class="logo">MY<span>PORTFOLIO.</span></a>
+        <a href="#home" class="logo">MB<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
 
         <nav class="navbar" id="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#contact">Contact</a>
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#story" class="nav-link">My Story</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#contact" class="nav-link">Contact</a>
         </nav>
-
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
-            ☰
-        </button>
     </header>
 
+    <main>
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> PERSONAL PORTFOLIO · 2026</p>
 
-    <!-- HOME SECTION -->
-    <section class="hero" id="home">
+                <h1>
+                    Hello, I'm<br>
+                    <span>Marjorie D.</span><br>
+                    Butalid.
+                </h1>
 
-        <div class="hero-text">
-            <p class="hero-subtitle">WELCOME TO MY CREATIVE SPACE</p>
+                <h2>A Creative, Hardworking<br>&amp; Ambitious Student.</h2>
 
-            <h1>
-                Hello, I'm <span>YOUR NAME</span>
-            </h1>
-
-            <h2>Student | Creative Thinker | Future Professional</h2>
-
-            <p>
-                Welcome to my personal portfolio! This website showcases
-                my background, skills, projects, achievements, and experiences.
-                Explore my journey as I continue learning, growing, and
-                developing my knowledge.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#about" class="btn">Discover More</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
-            </div>
-        </div>
-
-        <!-- HOME PROFILE PICTURE -->
-        <div class="hero-visual">
-            <div class="image-frame">
-                <img src="./profile.jpg" alt="My Profile Picture">
-                <div class="image-label">FIG. 01 — PROFILE</div>
-            </div>
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="about section" id="about">
-
-        <div class="section-heading">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
-
-        <div class="about-container">
-
-            <div class="about-image-placeholder">
-                <img src="./profile.jpg" alt="My Profile Picture">
-            </div>
-
-            <div class="about-content">
-                <h3>My Story</h3>
-
-                <p>
-                    Hello! I'm YOUR NAME, a student who is passionate about
-                    learning new things, exploring creativity, and improving
-                    my abilities. I believe that every experience is an
-                    opportunity to grow and become better.
+                <p class="hero-description">
+                    I am a passionate and dedicated student who enjoys learning
+                    new things, exploring creative ideas, and developing my skills.
+                    I believe in continuous growth, hard work, and determination.
+                    Welcome to my personal portfolio, where I share my journey,
+                    skills, achievements, and future aspirations.
                 </p>
 
-                <p>
-                    Through my academic journey and personal experiences,
-                    I continue to develop my knowledge, skills, and confidence
-                    as I work toward achieving my future goals.
-                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Discover My Story <span>↗</span></a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
 
-                <div class="about-details">
-                    <p><strong>Name:</strong> YOUR NAME</p>
-                    <p><strong>Location:</strong> Your City, Country</p>
-                    <p><strong>Interest:</strong> Technology & Creativity</p>
-                    <p><strong>Personality:</strong> Learning & Growing</p>
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <span>Dream big. Work hard. Keep growing.</span>
                 </div>
             </div>
 
-        </div>
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section class="skills section" id="skills">
-
-        <div class="section-heading">
-            <p>WHAT I CAN DO</p>
-            <h2>My <span>Skills</span></h2>
-        </div>
-
-        <div class="skills-container" id="skillsContainer">
-            <!-- Skills are generated by JavaScript -->
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section class="projects section" id="projects">
-
-        <div class="section-heading">
-            <p>MY CREATIVE WORK</p>
-            <h2>My <span>Projects</span></h2>
-        </div>
-
-        <div class="projects-container" id="projectsContainer">
-            <!-- Projects are generated by JavaScript -->
-        </div>
-
-    </section>
-
-
-    <!-- ACHIEVEMENTS SECTION -->
-    <section class="achievements section" id="achievements">
-
-        <div class="section-heading">
-            <p>MY PROGRESS AND MILESTONES</p>
-            <h2>My <span>Achievements</span></h2>
-        </div>
-
-        <div class="achievements-container" id="achievementsContainer">
-            <!-- Achievements are generated by JavaScript -->
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="contact section" id="contact">
-
-        <div class="section-heading">
-            <p>LET'S CONNECT</p>
-            <h2>Contact <span>Me</span></h2>
-        </div>
-
-        <div class="contact-content">
-            <p>
-                Thank you for visiting my portfolio! If you would like
-                to connect, collaborate, or learn more about me,
-                feel free to contact me.
-            </p>
-
-            <div class="contact-details">
-                <p><strong>Email:</strong> your@email.com</p>
-                <p><strong>Phone:</strong> Your Phone Number</p>
-                <p><strong>Location:</strong> Your City, Country</p>
+            <div class="hero-visual">
+                <div class="photo-decoration"></div>
+                <div class="photo-frame">
+                    <img src="./profile.jpg" alt="Portrait of Marjorie D. Butalid">
+                </div>
+                <div class="photo-caption">
+                    <span class="caption-number">01 / 06</span>
+                    <span class="caption-text">A little introduction</span>
+                </div>
+                <div class="floating-mark">M.</div>
             </div>
 
-            <a href="mailto:your@email.com" class="btn">
-                Send Me an Email
-            </a>
-        </div>
+            <div class="hero-bottom">
+                <span>BASED IN LILOAN, CEBU</span>
+                <a href="#about">SCROLL TO EXPLORE ↓</a>
+            </div>
+        </section>
 
-    </section>
+        <!-- ABOUT ME -->
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> GET TO KNOW ME</p>
+                <h2>Turning Dreams<br>into <em>Achievements.</em></h2>
+            </div>
 
+            <div class="about-layout">
+                <div class="about-image">
+                    <img src="./profile.jpg" alt="Marjorie D. Butalid">
+                    <div class="image-side-label">THE PERSON BEHIND THE JOURNEY</div>
+                </div>
+
+                <div class="about-text">
+                    <p class="intro-text">Hello! I'm Marjorie D. Butalid,</p>
+
+                    <p>
+                        a hardworking and ambitious student who believes that
+                        every experience brings an opportunity to learn and grow.
+                    </p>
+
+                    <p>
+                        I enjoy exploring new things, developing my abilities,
+                        and challenging myself to become better. I believe that
+                        success comes through dedication, patience, and determination.
+                        My biggest motivation is to build a successful future,
+                        become financially independent, and make my parents proud.
+                    </p>
+
+                    <div class="personal-details">
+                        <div class="detail-item">
+                            <span class="detail-label">FULL NAME</span>
+                            <span class="detail-value">Marjorie D. Butalid</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">LOCATION</span>
+                            <span class="detail-value">Liloan, Cebu, Philippines</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">INTEREST</span>
+                            <span class="detail-value">Creativity &amp; Learning</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">CURRENT STATUS</span>
+                            <span class="detail-value">Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="section-heading centered">
+                <p class="eyebrow"><span></span> WHAT I CAN DO</p>
+                <h2>Skills &amp; <em>Strengths.</em></h2>
+                <p class="section-description">
+                    Every skill is an opportunity to improve, create, and become better.
+                </p>
+            </div>
+
+            <div class="skills-grid" id="skillsContainer"></div>
+        </section>
+
+        <!-- MY STORY: THREE CARDS -->
+        <section class="story section" id="story">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> MORE ABOUT ME</p>
+                <h2>My Story, Purpose<br>&amp; <em>Passion.</em></h2>
+            </div>
+
+            <div class="story-grid" id="storyContainer"></div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="achievements section" id="achievements">
+            <div class="section-heading centered">
+                <p class="eyebrow"><span></span> MILESTONES &amp; RECOGNITION</p>
+                <h2>Things I've <em>Achieved.</em></h2>
+                <p class="section-description">
+                    Small and big milestones that remind me to keep moving forward.
+                </p>
+            </div>
+
+            <div class="achievement-list" id="achievementsContainer"></div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="contact-content">
+                <p class="eyebrow light-eyebrow"><span></span> LET'S CONNECT</p>
+                <h2>Have an idea?<br>Let's <em>talk.</em></h2>
+
+                <p class="contact-description">
+                    I would love to connect with people, share ideas, and explore
+                    new opportunities. Feel free to reach out through my contact
+                    information.
+                </p>
+
+                <a href="mailto:butalidmarjorie006@gmail.com" class="contact-button">
+                    Send Me an Email <span>↗</span>
+                </a>
+            </div>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span class="contact-label">EMAIL ADDRESS</span>
+                    <a href="mailto:butalidmarjorie006@gmail.com">
+                        butalidmarjorie006@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">PHONE NUMBER</span>
+                    <a href="tel:+639454365125">0945 436 5125</a>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">LOCATION</span>
+                    <span>Liloan, Cebu, Philippines</span>
+                </div>
+            </div>
+
+            <div class="contact-decoration">M.</div>
+        </section>
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <p>© <span id="year"></span> YOUR NAME. All Rights Reserved.</p>
-        <a href="#home">Back to Top ↑</a>
+        <a href="#home" class="footer-logo">MB<span>.</span></a>
+        <p>Designed with purpose by Marjorie D. Butalid.</p>
+        <p>© <span id="year"></span> All rights reserved.</p>
+        <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
     </footer>
 
-
     <script src="script.js"></script>
-
 </body>
 </html>
